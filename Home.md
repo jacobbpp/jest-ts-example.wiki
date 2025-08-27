@@ -1,5 +1,3 @@
-# Introduction
-
 Welcome to the **Jest + TypeScript Testing Walkthrough**!
 
 This guide is designed to help developers set up and run automated tests using **Jest** in a **TypeScript** project, with seamless integration into **GitHub Actions** for continuous testing.
